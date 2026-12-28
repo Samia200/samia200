@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=SamiaBouhanna&backgroundColor=dfe8ff,c6b6e8,eaf6ff&radius=50" width="150" alt="Samia anime style avatar" />
+<img src="[https://api.dicebear.com/9.x/adventurer/svg?seed=SamiaBouhanna&backgroundColor=dfe8ff,c6b6e8,eaf6ff&radius=50](https://4kwallpapers.com/images/walls/thumbs_3t/26972.png)" width="150" alt="Samia anime style avatar" />
 
 <br /><br />
 <a href="https://samia-bouhanna-portfolio.vercel.app/">
