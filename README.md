@@ -3,9 +3,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1E2749,25:435585,55:7D8FD3,80:C6B6E8,100:F3D49C&text=SAMIA%20BOUHANNA&fontColor=F8FAFF&fontSize=48&fontAlignY=38&desc=Frontend%20Developer%20%E2%9C%A6%20Anime%20UI%20Lover%20%E2%9C%A6%20Algeria&descAlignY=60&animation=fadeIn" width="100%" alt="Samia Bouhanna animated fantasy header" />
 
 <br />
-
-<img src="[https://api.dicebear.com/9.x/adventurer/svg?seed=SamiaBouhanna&backgroundColor=dfe8ff,c6b6e8,eaf6ff&radius=50](https://4kwallpapers.com/images/walls/thumbs_3t/26972.png)" width="150" alt="Samia anime style avatar" />
-
 <br /><br />
 <a href="https://samia-bouhanna-portfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge&logo=vercel&logoColor=1E2749" alt="Open portfolio" />
