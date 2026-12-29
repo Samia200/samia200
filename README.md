@@ -187,23 +187,6 @@ A cinematic portfolio that presents my skills, selected work, and design vision 
 </table>
 
 ---
-
-## 📜 Developer Journey
-
-<div align="center">
-```mermaid
-flowchart LR
-    A[Idea] --> B[Design]
-    B --> C[Code]
-    C --> D[Interaction]
-    D --> E[Launch]
-    E --> F[Improve]
-```
-</div>
-I love taking a project from the first spark of an idea to a refined product that users can actually enjoy.
-
----
-
 ## 📊 My GitHub Statistics
 
 <div align="center">
