@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1E2749,50:435585,100:7D8FD3&height=180&section=header&text=Samia%20Bouhanna&fontSize=48&fontColor=EAF6FF&animation=fadeIn&fontAlignY=45" width="100%"/>
@@ -122,7 +122,6 @@ This is a future research concept that motivates my interest in signal processin
 
 ## My Journey
 
-```mermaid
 flowchart LR
     A["2021<br/>HTML & CSS"] --> B["2022<br/>JavaScript & React"]
     B --> C["2023<br/>React Native"]
@@ -130,7 +129,7 @@ flowchart LR
     D --> E["2024–2029<br/>Computer Science Engineering"]
     E --> F["2026<br/>Python & AI Exploration"]
     F --> G["Future<br/>AI Engineering"]
-```
+
 
 ---
 
