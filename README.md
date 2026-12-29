@@ -1,268 +1,304 @@
+```markdown
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:1E2749,25:435585,55:7D8FD3,80:C6B6E8,100:F3D49C&text=SAMIA%20BOUHANNA&fontColor=F8FAFF&fontSize=48&fontAlignY=38&desc=Frontend%20Developer%20%E2%9C%A6%20Anime%20UI%20Lover%20%E2%9C%A6%20Algeria&descAlignY=60&animation=fadeIn" width="100%" alt="Samia Bouhanna animated fantasy header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2749,35:435585,70:7D8FD3,100:C6B6E8&height=200&section=header&text=SAMIA%20BOUHANNA&fontSize=48&fontColor=EAF6FF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20✦%20CS%20Student%20✦%20AI%20Explorer&descAlignY=60&descSize=16" width="100%"/>
 
-<br />
-<br /><br />
-<a href="https://samia-bouhanna-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge&logo=vercel&logoColor=1E2749" alt="Open portfolio" />
-</a>
-<a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=2600&pause=900&color=F3D49C&center=true&vCenter=true&width=900&lines=Welcome+to+my+digital+world+%E2%9C%A8;Frontend+Developer+with+a+fantasy+anime+soul;Python+%F0%9F%90%8D+and+TypeScript+%F0%9F%92%99+are+my+favorite+languages;React+%E2%80%A2+Next.js+%E2%80%A2+React+Native;Crafting+beautiful+and+alive+user+experiences;Turning+ideas+into+elegant+interactive+products"
-    alt="Animated typing intro"
-  />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=C6B6E8&center=true&vCenter=true&width=600&lines=Building+beautiful+digital+experiences;Learning+Python+and+Artificial+Intelligence;Turning+curiosity+into+real+projects;Dreaming+big+and+building+step+by+step" />
 
-<br />
+<br/>
 
-<a href="https://samia-bouhanna-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-435585?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/samia-bouhanna-0b370a224/">
-  <img src="https://img.shields.io/badge/LinkedIn-6C8BC5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:samiamin821940@gmail.com">
-  <img src="https://img.shields.io/badge/Email-BF8B67?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E2749?style=for-the-badge&logo=vercel&logoColor=EAF6FF)](https://samia-bouhanna-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-435585?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samia-bouhanna-0b370a224/)
+[![Email](https://img.shields.io/badge/Email-7D8FD3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samiamin821940@gmail.com)
 
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=Samia200&label=Profile%20Views&color=7D8FD3&style=flat-square" alt="Profile views" />
+![Profile Views](https://komarev.com/ghpvc/?username=Samia200&color=C6B6E8&style=flat-square)
 
 </div>
 
 ---
 
-## 🌸 About Me
-
-<img align="right" alt="Anime aesthetic divider" width="300" src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF6FF,50:C6B6E8,100:F3D49C&height=220&section=header&text=Fantasy%20Coder&fontSize=28&fontColor=435585&animation=blinking" />
+## 🌙 About Me
 
 ```javascript
 const samia = {
-  title: "Frontend Developer",
-  location: "Algeria 🇩🇿",
-  vibe: "Fantasy-anime inspired creator",
-  passion: "Building elegant, responsive and interactive interfaces",
-  favoriteLanguages: ["Python 🐍", "TypeScript 💙"],
-  currentFocus: ["React", "Next.js", "React Native", "AI products"],
-  learning: ["Python for AI", "Frontend architecture", "Artificial Intelligence"],
-  mission: "Create digital experiences that feel magical, smooth and memorable"
+    name: "Samia Bouhanna",
+    location: "Tlemcen, Algeria",
+
+    role: [
+        "Frontend Developer",
+        "Computer Science Engineering Student",
+        "AI Explorer"
+    ],
+
+    education: "Computer Science Engineering",
+
+    experience: {
+        frontend: "Self-taught since 2021",
+        react: "2022",
+        reactNative: "2023",
+        vue: "2024"
+    },
+
+    favoriteLanguages: ["Python", "TypeScript"],
+
+    currentlyLearning: [
+        "Python programming",
+        "Artificial Intelligence fundamentals",
+        "Machine Learning concepts",
+        "Data analysis and signal processing"
+    ],
+
+    interests: [
+        "Artificial Intelligence",
+        "Assistive Technology",
+        "Human-Computer Interaction",
+        "Creative UI Design"
+    ],
+
+    goal: "Build technology that makes a meaningful difference."
 };
 ```
 
-✨ I’m a passionate frontend developer who loves mixing **clean code**, **beautiful interfaces**, and **alive interaction**.
+I'm a Computer Science Engineering student and self-taught developer from Algeria.
 
-🌙 I enjoy building websites and applications that feel:
-- elegant
-- responsive
-- immersive
-- human
-- visually memorable
+I started my programming journey with HTML and CSS, gradually exploring JavaScript, React, React Native, and Vue.js. Today, I'm expanding my knowledge toward Python and Artificial Intelligence.
 
-💌 Reach me anytime at **samiamin821940@gmail.com**
+I enjoy combining creativity with engineering: building interfaces, exploring new technologies, and turning ideas into practical projects.
 
-<br clear="right"/>
+My long-term ambition is to contribute to intelligent technologies that can improve people's lives.
 
 ---
 
-## 🎨 Color Palette
+## 🎨 My Color Universe
 
-<div align="center">
-
-| Color | Hex | Mood |
-|------|------|------|
-| Deep Night Blue | `#1E2749` | cinematic base |
-| Royal Blue | `#435585` | fantasy depth |
-| Sky Aura | `#7D8FD3` | magical softness |
-| Lavender Mist | `#C6B6E8` | anime elegance |
-| Moonlight White | `#EAF6FF` | clean highlights |
-| Golden Light | `#F3D49C` | warm Genshin-style accent |
-
-</div>
+| Color | Hex |
+|---|---|
+| 🌌 Midnight Navy | `#1E2749` |
+| 💙 Royal Blue | `#435585` |
+| 💜 Periwinkle | `#7D8FD3` |
+| 🌸 Lavender | `#C6B6E8` |
+| ❄️ Ice Blue | `#EAF6FF` |
+| ✨ Soft Gold | `#F3D49C` |
 
 ---
 
-## ⚔️ My Tech Vision
+## 🧠 Tech Vision
 
-<div align="center">
+### Programming & Development
 
-### 💫 Favorite Languages
+![Python](https://img.shields.io/badge/Python-1E2749?style=flat-square&logo=python&logoColor=F3D49C)
+![JavaScript](https://img.shields.io/badge/JavaScript-435585?style=flat-square&logo=javascript&logoColor=F3D49C)
+![TypeScript](https://img.shields.io/badge/TypeScript-435585?style=flat-square&logo=typescript&logoColor=EAF6FF)
+![C](https://img.shields.io/badge/C-7D8FD3?style=flat-square&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1E2749?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-435585?style=flat-square&logo=css3&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=py,ts&theme=dark" alt="Python and TypeScript" />
+### Frameworks & Libraries
 
-<br /><br />
+![React](https://img.shields.io/badge/React-1E2749?style=flat-square&logo=react&logoColor=EAF6FF)
+![React Native](https://img.shields.io/badge/React_Native-435585?style=flat-square&logo=react&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-7D8FD3?style=flat-square&logo=vuedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-1E2749?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-435585?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<img src="https://img.shields.io/badge/Python-My_Favorite-F3D49C?style=for-the-badge&logo=python&logoColor=1E2749" alt="Python is my favorite language" />
-<img src="https://img.shields.io/badge/TypeScript-My_Favorite-7D8FD3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript is my favorite language" />
+### Python & AI Exploration
 
-<br /><br />
+![NumPy](https://img.shields.io/badge/NumPy-1E2749?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-435585?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-7D8FD3?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-C6B6E8?style=flat-square&logo=python&logoColor=1E2749)
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1E2749,40:435585,70:7D8FD3,100:C6B6E8&height=80&section=header&text=Frontend%20%26%20Programming%20Stack&fontSize=27&fontColor=FFFFFF" width="100%" />
+Currently exploring:
+- Python programming and scientific computing
+- Data preparation and feature extraction
+- Signal visualization and preprocessing
+- Machine Learning fundamentals
+- Classification and model evaluation
 
-<br />
+### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vue,tailwind&theme=dark" alt="Python, TypeScript and frontend stack" />
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:C6B6E8,50:7D8FD3,100:435585&height=80&section=header&text=Tools%20%26%20Design&fontSize=28&fontColor=FFFFFF" width="100%" />
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vite,vercel,linux&theme=dark" alt="Tools and design" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/React_Native-1E2749?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/UI%2FUX-435585?style=for-the-badge&logo=figma&logoColor=white" alt="UI/UX" />
-<img src="https://img.shields.io/badge/Responsive_Design-7D8FD3?style=for-the-badge&logo=css3&logoColor=white" alt="Responsive design" />
-<img src="https://img.shields.io/badge/Interactive_Interfaces-C6B6E8?style=for-the-badge&logo=react&logoColor=1E2749" alt="Interactive interfaces" />
-
-</div>
-
----
-
-## 🗺️ Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🍨 Crèmerie de Ghazaouet
-A modern and responsive commerce website with a user-friendly catalogue and a polished visual identity.
-
-**Stack:** React, JavaScript, CSS, Vercel
-
-<a href="https://cremerie-de-ghazaouet-website.vercel.app/">
-  <img src="https://img.shields.io/badge/View_Project-435585?style=for-the-badge&logo=vercel&logoColor=white" alt="View project" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 Zaya Digital Clinic
-A clean healthcare interface focused on clarity, structure, and a smooth patient-centered experience.
-
-**Stack:** TypeScript, React, Vercel
-
-<a href="https://zaya-clinic-nine.vercel.app/">
-  <img src="https://img.shields.io/badge/View_Project-435585?style=for-the-badge&logo=vercel&logoColor=white" alt="View project" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏙️ AI Real Estate Platform
-An AI-powered real estate product concept that organizes market data and helps users discover better opportunities.
-
-**Stack:** Vue.js, JavaScript, Product Thinking
-
-<a href="https://samia-bouhanna-portfolio.vercel.app/#work">
-  <img src="https://img.shields.io/badge/View_Case_Study-7D8FD3?style=for-the-badge&logo=vercel&logoColor=white" alt="View case study" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 My Portfolio
-A cinematic portfolio that presents my skills, selected work, and design vision with a modern personality.
-
-**Stack:** Frontend, Motion, Responsive Design
-
-<a href="https://samia-bouhanna-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge&logo=vercel&logoColor=1E2749" alt="Open portfolio" />
-</a>
-
-</td>
-</tr>
-</table>
+![Git](https://img.shields.io/badge/Git-1E2749?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-435585?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-7D8FD3?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-C6B6E8?style=flat-square&logo=figma&logoColor=1E2749)
+![Vercel](https://img.shields.io/badge/Vercel-1E2749?style=flat-square&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-435585?style=flat-square&logo=linux&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-7D8FD3?style=flat-square&logo=supabase&logoColor=white)
 
 ---
 
-## 📜 Developer Journey
+## ✨ Featured Projects
 
-<div align="center">
+### 🍦 Crèmerie de Ghazaouet
+
+A responsive website created for a local ice cream business, focusing on a clean visual identity and user-friendly experience.
+
+**Technologies:** React.js · CSS · Vercel
+
+🔗 [View Project](https://cremerie-de-ghazaouet-website.vercel.app/)
+
+### 🏥 Zaya Digital Clinic
+
+A digital clinic website designed to present healthcare services through a structured and accessible interface.
+
+**Technologies:** React · TypeScript · Vercel
+
+🔗 [View Project](https://zaya-clinic-nine.vercel.app/)
+
+### 🏡 AI Real Estate Matching Platform
+
+A real estate platform concept designed to help agents organize seller and customer information and identify potential matches.
+
+**Technologies:** Vue.js · JavaScript
+
+*An exploration of product thinking and possible AI-powered matching workflows.*
+
+### 📱 React Native Mobile Application
+
+A mobile application project developed while exploring React Native, mobile interfaces, and application structure.
+
+**Technologies:** React Native · JavaScript
+
+### 🛡️ CYWORK — USB HID Security Lab
+
+A collaborative university project exploring USB HID security and cybersecurity awareness.
+
+Contributed to a web application connected to a project involving ESP32-S3 Bluetooth HID technology.
+
+**Technologies:** React · TypeScript · Supabase · Vercel · ESP32-S3
+
+*Developed collaboratively as part of a university project.*
+
+---
+
+## 🧪 Exploring Artificial Intelligence
+
+My interest in Artificial Intelligence is growing through practical experimentation and beginner-friendly projects.
+
+### 🎙️ VocalSignal AI
+**A Python-Based Muscle Signal Analysis Lab**
+
+VocalSignal AI is a beginner-level research-oriented project inspired by my long-term interest in assistive communication technology.
+
+The project explores how muscle-signal patterns could be analyzed using Python and machine learning concepts.
+
+**Current implementation:**
+- Generate synthetic EMG-inspired signals.
+- Represent three activity levels: Rest, Moderate, and Strong.
+- Store generated recordings in CSV format.
+- Visualize signal patterns.
+- Extract numerical features from signals.
+
+**Features currently explored:**
+
+| Feature | Description |
+|---|---|
+| MAV | Mean Absolute Value |
+| RMS | Root Mean Square |
+| STD | Standard Deviation |
+| WL | Waveform Length |
+| ZC | Zero Crossings |
+| VAR | Variance |
+
+**Technologies:** Python · NumPy · Pandas · SciPy · Matplotlib
+
+**Next learning steps:**
+- Signal preprocessing and filtering
+- Window-based feature extraction
+- Dataset preparation
+- Classification using Scikit-learn
+- Model evaluation
+
+> Important: The current project uses synthetic EMG-inspired data. It does not yet use real human muscle recordings or wearable electrodes.
+
+---
+
+## 🌱 My Long-Term AI Interest
+
+### AI-Powered Assistive Communication
+
+One of my long-term ideas is a wearable neck patch that could help people who are deaf but can vocalize communicate through synthesized speech.
+
+The concept involves:
+1. Detecting muscle activity associated with attempted speech.
+2. Learning an individual's signal patterns through personalized calibration.
+3. Exploring AI models to interpret those patterns.
+4. Converting recognized patterns into understandable synthesized speech.
+
+This is currently a research idea, not a completed or tested device. It motivates my interest in signal processing, machine learning, and assistive technology.
+
+---
+
+## 🗺️ My Developer Journey
 
 ```mermaid
-flowchart LR
-    A[Idea] --> B[Design]
-    B --> C[Code]
-    C --> D[Interaction]
-    D --> E[Launch]
-    E --> F[Improve]
+flowchart TD
+    A["🌱 2021 — HTML & CSS"] --> B["⚡ 2022 — JavaScript & React"]
+    B --> C["📱 2023 — React Native & Frontend Experience"]
+    C --> D["💜 2024 — Vue.js & Team Projects"]
+    D --> E["🎓 2024–2029 — Computer Science Engineering"]
+    E --> F["🐍 2026 — Python & Scientific Computing"]
+    F --> G["🧪 VocalSignal AI — Signal Analysis"]
+    G --> H["🤖 Exploring Machine Learning"]
+    H --> I["✨ Future: Artificial Intelligence Engineering"]
 ```
 
-</div>
-
-I love taking a project from the first spark of an idea to a refined product that users can actually enjoy.
-
 ---
 
-## 📊 My GitHub Statistics
+## 📊 GitHub Universe
 
 <div align="center">
 
-<p>
-  These cards update from my public GitHub repositories and contributions.
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Samia200&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E2749&title_color=C6B6E8&icon_color=7D8FD3&text_color=EAF6FF" />
 
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samia200&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E2749&title_color=C6B6E8&text_color=EAF6FF" />
 
-
-<br /><br />
-
-<img
-  src="https://streak-stats.demolab.com?user=Samia200&theme=tokyonight&hide_border=true&ring=F3D49C&fire=F3D49C&currStreakLabel=EAF6FF"
-  width="70%"
-  alt="Samia's GitHub contribution streak"
-/>
-
-<br /><br />
-
-
+<img src="https://streak-stats.demolab.com?user=Samia200&theme=tokyonight&hide_border=true&background=1E2749&ring=C6B6E8&fire=F3D49C&currStreakLabel=EAF6FF" />
 
 </div>
 
-> **Note:** “Top Languages” is calculated from the code in public repositories.  
-> My personal favorite languages are **Python** and **TypeScript**, even when the chart displays other languages first.
+---
+
+## 🚀 Current Mission
+
+- 🎓 Continue developing my Computer Science engineering foundations.
+- 💻 Build practical projects and improve my software development skills.
+- 🐍 Strengthen my Python programming and scientific computing knowledge.
+- 🧠 Explore Artificial Intelligence and Machine Learning fundamentals.
+- 🧪 Develop VocalSignal AI step by step.
+- 📚 Improve my mathematics, logic, and problem-solving skills.
+- ✨ Prepare for my future studies in Artificial Intelligence.
 
 ---
 
-## ✨ Current Mission
+## 🌸 A Few Things About Me
 
-- Build more advanced and polished frontend products
-- Strengthen my Python and TypeScript skills
-- Build stronger React and Next.js applications
-- Learn AI and Python more deeply
-- Create useful digital products for real businesses
-- Work with international clients and creative teams
-- Make interfaces feel more emotional, premium, and alive
+- 🎨 I love anime-inspired and fantasy-themed aesthetics.
+- 💻 I enjoy turning ideas into interactive digital experiences.
+- 🐍 Python is one of my favorite languages to explore.
+- 🧠 I'm curious about how AI can solve real-world problems.
+- 🌱 I believe consistent learning is more important than pretending to know everything.
 
 ---
 
-## 🌠 Fun Facts
-
-- 🎨 I love beautiful UI and cinematic visual style
-- ⚡ I enjoy turning complex ideas into clear interfaces
-- 🌙 I like dark elegant color systems with magical accents
-- 🚀 I’m always growing through new projects and experiments
-
----
+## 💌 Let's Connect
 
 <div align="center">
 
-### “Every interface should feel like a world worth entering.”
+**Have an idea, a project, or an opportunity to collaborate?**
 
-<a href="mailto:samiamin821940@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-435585?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-1E2749?style=for-the-badge&logo=vercel&logoColor=white)](https://samia-bouhanna-portfolio.vercel.app/)
 
-<br /><br />
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-435585?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samia-bouhanna-0b370a224/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:F3D49C,35:C6B6E8,70:7D8FD3,100:1E2749" width="100%" alt="Fantasy footer" />
+[![Email](https://img.shields.io/badge/Send_Me_an_Email-7D8FD3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samiamin821940@gmail.com)
+
+<br/>
+
+*"The best way to predict the future is to build it."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2749,35:435585,70:7D8FD3,100:C6B6E8&height=120&section=footer" width="100%"/>
 
 </div>
-
+```
 
