@@ -35,7 +35,7 @@
 
 </div>
 
----
+
 
 ## 🌸 About Me
 
@@ -77,12 +77,12 @@ const samia = {
 💌 Reach me anytime at [**samiamin821940@gmail.com**](mailto\:samiamin821940@gmail.com)
 
 \<br clear="right"/>
-
+```
 ---
 
 ## 🎨 Color Palette
 
-\<div align="center">
+<div align="center">
 
 | Color           | Hex       | Mood                      |
 | --------------- | --------- | ------------------------- |
@@ -93,59 +93,59 @@ const samia = {
 | Moonlight White | `#EAF6FF` | clean highlights          |
 | Golden Light    | `#F3D49C` | warm Genshin-style accent |
 
-\</div>
+</div>
 
 ---
 
 ## ⚔️ My Tech Vision
 
-\<div align="center">
+<div align="center">
 
 ### 💫 Favorite Languages
 
-\<img src="[https://skillicons.dev/icons?i=py,ts&theme=dark](https://skillicons.dev/icons?i=py,ts\&theme=dark)" alt="Python and TypeScript" />
+<img src="[https://skillicons.dev/icons?i=py,ts&theme=dark](https://skillicons.dev/icons?i=py,ts\&theme=dark)" alt="Python and TypeScript" />
 
-\<br />\<br />
+<br ><br />
 
-\<img src="[https://img.shields.io/badge/Python-My_Favorite-F3D49C?style=for-the-badge&logo=python&logoColor=1E2749](https://img.shields.io/badge/Python-My_Favorite-F3D49C?style=for-the-badge\&logo=python\&logoColor=1E2749)" alt="Python is my favorite language" />
-\<img src="[https://img.shields.io/badge/TypeScript-My_Favorite-7D8FD3?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-My_Favorite-7D8FD3?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript is my favorite language" />
+<img src="[https://img.shields.io/badge/Python-My_Favorite-F3D49C?style=for-the-badge&logo=python&logoColor=1E2749](https://img.shields.io/badge/Python-My_Favorite-F3D49C?style=for-the-badge\&logo=python\&logoColor=1E2749)" alt="Python is my favorite language" />
+<img src="[https://img.shields.io/badge/TypeScript-My_Favorite-7D8FD3?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-My_Favorite-7D8FD3?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript is my favorite language" />
 
-\<br />\<br />
+<br ><br />
 
-\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0:1E2749,40:435585,70:7D8FD3,100\:C6B6E8&height=80&section=header&text=Frontend%20%26%20Programming%20Stack&fontSize=27&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0:1E2749,40:435585,70:7D8FD3,100\:C6B6E8\&height=80\&section=header\&text=Frontend%20%26%20Programming%20Stack\&fontSize=27\&fontColor=FFFFFF)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=soft&color=0:1E2749,40:435585,70:7D8FD3,100\:C6B6E8&height=80&section=header&text=Frontend%20%26%20Programming%20Stack&fontSize=27&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0:1E2749,40:435585,70:7D8FD3,100\:C6B6E8\&height=80\&section=header\&text=Frontend%20%26%20Programming%20Stack\&fontSize=27\&fontColor=FFFFFF)" width="100%" />
 
-\<br />
+<br >
 
-\<img src="[https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vue,tailwind&theme=dark](https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vue,tailwind\&theme=dark)" alt="Python, TypeScript and frontend stack" />
+<img src="[https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vue,tailwind&theme=dark](https://skillicons.dev/icons?i=py,ts,js,html,css,react,nextjs,vue,tailwind\&theme=dark)" alt="Python, TypeScript and frontend stack" />
 
-\<br />\<br />
+<br ><br />
 
-\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0\:C6B6E8,50:7D8FD3,100:435585&height=80&section=header&text=Tools%20%26%20Design&fontSize=28&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0\:C6B6E8,50:7D8FD3,100:435585\&height=80\&section=header\&text=Tools%20%26%20Design\&fontSize=28\&fontColor=FFFFFF)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=soft&color=0\:C6B6E8,50:7D8FD3,100:435585&height=80&section=header&text=Tools%20%26%20Design&fontSize=28&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0\:C6B6E8,50:7D8FD3,100:435585\&height=80\&section=header\&text=Tools%20%26%20Design\&fontSize=28\&fontColor=FFFFFF)" width="100%" />
 
-\<br />
+<br />
 
-\<img src="[https://skillicons.dev/icons?i=figma,git,github,vscode,vite,vercel,linux&theme=dark](https://skillicons.dev/icons?i=figma,git,github,vscode,vite,vercel,linux\&theme=dark)" alt="Tools and design" />
+<img src="[https://skillicons.dev/icons?i=figma,git,github,vscode,vite,vercel,linux&theme=dark](https://skillicons.dev/icons?i=figma,git,github,vscode,vite,vercel,linux\&theme=dark)" alt="Tools and design" />
 
-\<br />\<br />
+<br ><br />
 
-\<img src="[https://img.shields.io/badge/React_Native-1E2749?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-1E2749?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React Native" /> \<img src="[https://img.shields.io/badge/UI%2FUX-435585?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/UI%2FUX-435585?style=for-the-badge\&logo=figma\&logoColor=white)" alt="UI/UX" /> \<img src="[https://img.shields.io/badge/Responsive_Design-7D8FD3?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/Responsive_Design-7D8FD3?style=for-the-badge\&logo=css3\&logoColor=white)" alt="Responsive design" /> \<img src="[https://img.shields.io/badge/Interactive_Interfaces-C6B6E8?style=for-the-badge&logo=react&logoColor=1E2749](https://img.shields.io/badge/Interactive_Interfaces-C6B6E8?style=for-the-badge\&logo=react\&logoColor=1E2749)" alt="Interactive interfaces" />
+<img src="[https://img.shields.io/badge/React_Native-1E2749?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-1E2749?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React Native" /> \<img src="[https://img.shields.io/badge/UI%2FUX-435585?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/UI%2FUX-435585?style=for-the-badge\&logo=figma\&logoColor=white)" alt="UI/UX" /> \<img src="[https://img.shields.io/badge/Responsive_Design-7D8FD3?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/Responsive_Design-7D8FD3?style=for-the-badge\&logo=css3\&logoColor=white)" alt="Responsive design" /> \<img src="[https://img.shields.io/badge/Interactive_Interfaces-C6B6E8?style=for-the-badge&logo=react&logoColor=1E2749](https://img.shields.io/badge/Interactive_Interfaces-C6B6E8?style=for-the-badge\&logo=react\&logoColor=1E2749)" alt="Interactive interfaces" />
 
-\<br />\<br />
+<br><br />
 
-\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0:1E2749,50:435585,100:7D8FD3&height=75&section=header&text=Python%20%26%20AI%20Exploration&fontSize=26&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0:1E2749,50:435585,100:7D8FD3\&height=75\&section=header\&text=Python%20%26%20AI%20Exploration\&fontSize=26\&fontColor=FFFFFF)" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=soft&color=0:1E2749,50:435585,100:7D8FD3&height=75&section=header&text=Python%20%26%20AI%20Exploration&fontSize=26&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=soft\&color=0:1E2749,50:435585,100:7D8FD3\&height=75\&section=header\&text=Python%20%26%20AI%20Exploration\&fontSize=26\&fontColor=FFFFFF)" width="100%" />
 
-\<br />
+<br />
 
-\<img src="[https://skillicons.dev/icons?i=numpy,scipy&theme=dark](https://skillicons.dev/icons?i=numpy,scipy\&theme=dark)" alt="Scientific computing tools" />
+<img src="[https://skillicons.dev/icons?i=numpy,scipy&theme=dark](https://skillicons.dev/icons?i=numpy,scipy\&theme=dark)" alt="Scientific computing tools" />
 
-\<br />\<br />
+<br ><br />
 
-\<img src="[https://img.shields.io/badge/NumPy-1E2749?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-1E2749?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />
-\<img src="[https://img.shields.io/badge/Pandas-435585?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-435585?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />
-\<img src="[https://img.shields.io/badge/SciPy-7D8FD3?style=for-the-badge&logo=scipy&logoColor=white](https://img.shields.io/badge/SciPy-7D8FD3?style=for-the-badge\&logo=scipy\&logoColor=white)" alt="SciPy" />
-\<img src="[https://img.shields.io/badge/Matplotlib-C6B6E8?style=for-the-badge&logo=python&logoColor=1E2749](https://img.shields.io/badge/Matplotlib-C6B6E8?style=for-the-badge\&logo=python\&logoColor=1E2749)" alt="Matplotlib" />
+<img src="[https://img.shields.io/badge/NumPy-1E2749?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-1E2749?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />
+<img src="[https://img.shields.io/badge/Pandas-435585?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-435585?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />
+<img src="[https://img.shields.io/badge/SciPy-7D8FD3?style=for-the-badge&logo=scipy&logoColor=white](https://img.shields.io/badge/SciPy-7D8FD3?style=for-the-badge\&logo=scipy\&logoColor=white)" alt="SciPy" />
+<img src="[https://img.shields.io/badge/Matplotlib-C6B6E8?style=for-the-badge&logo=python&logoColor=1E2749](https://img.shields.io/badge/Matplotlib-C6B6E8?style=for-the-badge\&logo=python\&logoColor=1E2749)" alt="Matplotlib" />
 
-\</div>
+</div>
 
 Currently exploring:
 
@@ -159,9 +159,9 @@ Currently exploring:
 
 ## 🗺️ Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🍨 Crèmerie de Ghazaouet
 
@@ -169,12 +169,12 @@ A modern and responsive commerce website with a user-friendly catalogue and a po
 
 **Stack:** React, JavaScript, CSS, Vercel
 
-\<a href="[https://cremerie-de-ghazaouet-website.vercel.app/](https://cremerie-de-ghazaouet-website.vercel.app/)">
+<a href="[https://cremerie-de-ghazaouet-website.vercel.app/](https://cremerie-de-ghazaouet-website.vercel.app/)">
 &#x20; \<img src="[https://img.shields.io/badge/View_Project-435585?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/View_Project-435585?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="View project" />
-\</a>
+</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🩺 Zaya Digital Clinic
 
@@ -182,15 +182,15 @@ A clean healthcare interface focused on clarity, structure, and a smooth patient
 
 **Stack:** TypeScript, React, Vercel
 
-\<a href="[https://zaya-clinic-nine.vercel.app/](https://zaya-clinic-nine.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/View_Project-435585?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/View_Project-435585?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="View project" />
-\</a>
+<a href="[https://zaya-clinic-nine.vercel.app/](https://zaya-clinic-nine.vercel.app/)">
+&#x20; <img src="[https://img.shields.io/badge/View_Project-435585?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/View_Project-435585?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="View project" />
+</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🏙️ AI Real Estate Platform
 
@@ -198,12 +198,12 @@ An AI-powered real estate product concept that organizes market data and helps u
 
 **Stack:** Vue.js, JavaScript, Product Thinking
 
-\<a href="[https://samia-bouhanna-portfolio.vercel.app/#work](https://samia-bouhanna-portfolio.vercel.app/#work)">
-&#x20; \<img src="[https://img.shields.io/badge/View_Case_Study-7D8FD3?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/View_Case_Study-7D8FD3?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="View case study" />
-\</a>
+<a href="[https://samia-bouhanna-portfolio.vercel.app/#work](https://samia-bouhanna-portfolio.vercel.app/#work)">
+&#x20; <img src="[https://img.shields.io/badge/View_Case_Study-7D8FD3?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/View_Case_Study-7D8FD3?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="View case study" />
+</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🌐 My Portfolio
 
@@ -211,15 +211,15 @@ A cinematic portfolio that presents my skills, selected work, and design vision 
 
 **Stack:** Frontend, Motion, Responsive Design
 
-\<a href="[https://samia-bouhanna-portfolio.vercel.app/](https://samia-bouhanna-portfolio.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge&logo=vercel&logoColor=1E2749](https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge\&logo=vercel\&logoColor=1E2749)" alt="Open portfolio" />
-\</a>
+<a href="[https://samia-bouhanna-portfolio.vercel.app/](https://samia-bouhanna-portfolio.vercel.app/)">
+&#x20; <img src="[https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge&logo=vercel&logoColor=1E2749](https://img.shields.io/badge/Open_Portfolio-F3D49C?style=for-the-badge\&logo=vercel\&logoColor=1E2749)" alt="Open portfolio" />
+</a>
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🛡️ CYWORK — USB HID Security Lab
 
@@ -229,8 +229,8 @@ Contributed to a web application connected to an ESP32-S3 Bluetooth HID project.
 
 **Stack:** React, TypeScript, Supabase, Vercel, ESP32-S3
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🎙️ VocalSignal AI
 
@@ -240,9 +240,9 @@ A Python-based muscle signal analysis lab exploring synthetic EMG-inspired signa
 
 **Current stage:** Synthetic signal generation and feature analysis.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -291,18 +291,17 @@ This is currently a research idea, not a completed or tested device. It motivate
 
 ## 📜 Developer Journey
 
-\<div align="center">
+<div align="center">
 
-```mermaid
 flowchart LR
     A[Idea] --> B[Design]
     B --> C[Code]
     C --> D[Interaction]
     D --> E[Launch]
     E --> F[Improve]
-```
 
-\</div>
+
+</div>
 
 I love taking a project from the first spark of an idea to a refined product that users can actually enjoy.
 
@@ -310,23 +309,23 @@ I love taking a project from the first spark of an idea to a refined product tha
 
 ## 📊 My GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<p>
+<p>
 &#x20; These cards update from my public GitHub repositories and contributions.
-\</p>
+</p>
 
-\<br />\<br />
+<br /><br />
 
-\<img
+<img
 src="[https://streak-stats.demolab.com?user=Samia200&theme=tokyonight&hide_border=true&ring=F3D49C&fire=F3D49C&currStreakLabel=EAF6FF](https://streak-stats.demolab.com?user=Samia200\&theme=tokyonight\&hide_border=true\&ring=F3D49C\&fire=F3D49C\&currStreakLabel=EAF6FF)"
 width="70%"
 alt="Samia's GitHub contribution streak"
 />
 
-\<br />\<br />
+<br /><br />
 
-\</div>
+</div>
 
 > **Note:** “Top Languages” is calculated from the code in public repositories.
 > My personal favorite languages are **Python** and **TypeScript**, even when the chart displays other languages first.
@@ -357,18 +356,18 @@ alt="Samia's GitHub contribution streak"
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### “Every interface should feel like a world worth entering.”
 
-\<a href="mailto\:samiamin821940\@gmail.com">
-&#x20; \<img src="[https://img.shields.io/badge/Contact_Me-435585?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact_Me-435585?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact me" />
-\</a>
+<a href="mailto\:samiamin821940\@gmail.com">
+&#x20; <img src="[https://img.shields.io/badge/Contact_Me-435585?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Contact_Me-435585?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact me" />
+</a>
 
-\<br />\<br />
+<br /><br />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0\:F3D49C,35\:C6B6E8,70:7D8FD3,100:1E2749](https://capsule-render.vercel.app/api?type=waving\&height=140\&section=footer\&color=0\:F3D49C,35\:C6B6E8,70:7D8FD3,100:1E2749)" width="100%" alt="Fantasy footer" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0\:F3D49C,35\:C6B6E8,70:7D8FD3,100:1E2749](https://capsule-render.vercel.app/api?type=waving\&height=140\&section=footer\&color=0\:F3D49C,35\:C6B6E8,70:7D8FD3,100:1E2749)" width="100%" alt="Fantasy footer" />
 
-\</div>
+</div>
 \`\`\`
 
